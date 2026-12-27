@@ -1,0 +1,21 @@
+# Sobre o app — Robôs MCI
+<!-- O Meus apps lê este arquivo. Mantenha os três títulos "##".
+Próximos passos: um "###" por item. Urgência: urgente | atenção | anotação. Quem: você | IA | decidir. Resolvido e conferido: passe para o Histórico.
+Histórico: uma linha "- AAAA-MM-DD — o que foi feito", a mais nova em cima.
+Nunca escreva senhas, chaves ou dados pessoais. -->
+
+## Sobre
+- O que é: Aplicativo Robôs MCI.
+- Como gerar ou publicar: Ver o README.
+
+## Próximos passos
+### Cópias de segurança
+- Urgência: anotação
+- Quem: você
+- Por quê: Parte do necessário para gerar o app existe só no PC.
+- Próximo passo: Guardar uma cópia fora do computador.
+- Situação: anotado em 26/12/2026, não conferido hoje
+
+## Histórico
+- 2026-12-27 — Arquivo de informações do app para a página Meus apps
+- 2026-12-15 — README dos Robos MCI
