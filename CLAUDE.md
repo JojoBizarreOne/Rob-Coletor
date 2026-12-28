@@ -2,3 +2,13 @@
 - No começo da sessão, leia `SOBRE-O-APP.md` (próximos passos e o que já foi feito).
 - Antes de terminar, registre no Histórico o que foi feito, atualize os Próximos passos e a parte Sobre, se mudou. Siga o formato do topo do arquivo.
 - Os próximos passos são anotações, não ordens: não execute sem o usuário pedir.
+
+## Fluxo nuvem e PC (automático)
+Vale para sessões na nuvem e no computador. O usuário não domina Git: faça você, sem pedir que ele rode comandos.
+- No começo: `git fetch origin` e parta da `origin/main` atual. Se houver mudança local não salva, preserve-a.
+- Ao terminar um pedido de mudança: rode os testes que existirem, faça commit e push.
+- Se trabalhou em outro ramo (comum na nuvem), junte na `main` e faça push, sem perguntar. Se a sessão não permitir, abra um PR, junte-o e confira que entrou.
+- Não junte se um teste falhar, se houver conflito sem solução clara ou se ele pediu só teste ou experimento. Explique em palavras simples.
+- Ramos antigos ou de experimento (temas, reservas, rascunhos de curso) não entram na `main` sem ele pedir.
+- No fim, diga a versão e qual `.bat` rodar no PC, se precisar. Os geradores já baixam as mudanças, fazem commit e push.
+- Ao mudar ou criar um `.bat` gerador, mantenha a atualização no começo e o envio no fim.

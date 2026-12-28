@@ -17,5 +17,6 @@ Nunca escreva senhas, chaves ou dados pessoais. -->
 - Situação: anotado em 26/12/2026, não conferido hoje
 
 ## Histórico
+- 2026-12-28 — Fluxo automático nuvem e PC no CLAUDE.md
 - 2026-12-27 — Arquivo de informações do app para a página Meus apps
 - 2026-12-15 — README dos Robos MCI
