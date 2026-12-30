@@ -1,0 +1,5 @@
+automaton 1.5.0
+Nome e visual novos: Robôs MCI agora é Lupus Automaton, com o lobo-guará pixelado como ícone.
+A tela de entrada ganhou “Esqueci minha senha”.
+Botões legíveis no modo escuro.
+Seu login e seus robôs continuam. No Android, instale por cima da versão antiga.

@@ -13,4 +13,4 @@ Para usar o app, entre com a sua conta do MCI. O Admin precisa ter liberado o se
 
 O app de Windows se atualiza sozinho. No Android, quando o app avisar que há versão nova, baixe o APK de novo e instale por cima: seus robôs continuam salvos no MCI.
 
-Este repositório guarda só os instaladores (aba **Releases**).
+Este repositório guarda os instaladores (aba **Releases**) e o gerador deles (`gerar-automaton.bat`).
