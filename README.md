@@ -1,6 +1,6 @@
-# Robôs MCI
+# Lupus Automaton
 
-App dos Robôs MCI para Windows e Android. Os robôs rodam no seu aparelho e enviam o que encontram ao MCI, onde o Monitor revisa antes de recomendar.
+App Lupus Automaton (antes, Robôs MCI) para Windows e Android. Os robôs rodam no seu aparelho e enviam o que encontram ao MCI, onde o Monitor revisa antes de recomendar.
 
 ## Baixar
 
