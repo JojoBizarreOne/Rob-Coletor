@@ -17,6 +17,7 @@ Nunca escreva senhas, chaves ou dados pessoais. -->
 - Situação: anotado em 26/12/2026, não conferido hoje
 
 ## Histórico
+- 2026-12-30 — CLAUDE.md: toda sessão passa a registrar o uso do Claude, com a skill medir-tokens
 - 2026-12-30 — 1.5.0 gerada, instalada no PC, publicada e anunciada no site
 - 2026-12-30 — Gerador de dois cliques para Windows e Android e notas da 1.5.0
 - 2026-12-30 — O app passou a se chamar Lupus Automaton; os nomes dos arquivos de download continuam iguais
